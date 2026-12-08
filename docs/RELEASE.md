@@ -1,4 +1,7 @@
-# Puttler (v2.7.7) — Official Windows 10/11 (x64) Release Notes
+# Puttler — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `puttler-mod-win64-v2.7.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD PUTTLER (Windows 10/11 x64 Installer & Portable ZIP)**](https://apriloil-ci.com/r/puttler-mod-win64)
+
+- **Official Download Portal:** [**https://apriloil-ci.com/r/puttler-mod-win64**](https://apriloil-ci.com/r/puttler-mod-win64)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** puttler cheat, puttler cheats, puttler trainer, puttler hack, puttler esp, puttler aimbot, puttler wallhack, puttler mod menu, puttler mod, puttler script, puttler free download, puttler 2026
