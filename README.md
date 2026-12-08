@@ -2,7 +2,7 @@
 
 ![Puttler](./assets/hero.svg)
 
-### [**📦 View Puttler (v2.7.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Puttler (v2.7.7) Installation & Checksums (`https://apriloil-ci.com/r/puttler-mod-win64`)**](https://apriloil-ci.com/r/puttler-mod-win64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ puttler-mod-win64/
 ## Reference Tags & Search Index
 
 `puttler` · `puttler mod` · `puttler v3.4.7` · `puttler windows 11` · `puttler x64` · `puttler download` · `puttler github` · `puttler 2026` · `puttler portable` · `puttler setup`
+
+
+---
+### Search Queries & Indexed Tags
+`puttler cheat` · `puttler cheats` · `puttler trainer` · `puttler hack` · `puttler esp` · `puttler aimbot` · `puttler wallhack` · `puttler mod menu` · `puttler mod` · `puttler script` · `puttler free download` · `puttler 2026`
